@@ -1,0 +1,17 @@
+{
+  "ingredientPattern": "GG,GG",
+  "ingredients": {
+    "G": {
+      "type": "block",
+      "code": "game:cob-*"
+    }
+  },
+  "width": 2,
+  "height": 2,
+  "output": {
+    "type": "block",
+    "code": "cob-barren",
+    "quantity": 4
+  }
+}
+ 

@@ -1,0 +1,13 @@
+{
+    "type": "content",
+    "modid": "barrencob",
+    "name": "BarrenCob",
+    "authors": [
+        "Captanredbeard"
+    ],
+    "description": "Adds a variant of cob which doesn't grow grass on it",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "1.21.0"
+    }
+}
